@@ -1,0 +1,680 @@
+Timestamp(s),Vehicle_ID,Speed(km/h),Violation_Type
+0.94,4,-,Lane Violation
+1.01,16,64.3,Over-speeding
+1.38,14,-,Lane Violation
+1.38,16,86.9,Over-speeding
+1.92,9,-,Lane Violation
+2.12,17,-,Lane Violation
+2.86,9,56.3,Over-speeding
+2.93,9,50.2,Over-speeding
+2.96,9,55.7,Over-speeding
+3.03,9,60.8,Over-speeding
+3.06,9,64.0,Over-speeding
+3.1,9,69.2,Over-speeding
+3.47,12,-,Lane Violation
+3.6,9,78.4,Over-speeding
+3.6,52,61.1,Over-speeding
+3.6,55,52.8,Over-speeding
+3.63,55,-,Lane Violation
+3.67,52,61.3,Over-speeding
+3.67,55,53.1,Over-speeding
+3.7,55,61.5,Over-speeding
+3.74,52,50.4,Over-speeding
+3.74,55,64.6,Over-speeding
+3.77,52,54.5,Over-speeding
+3.77,55,85.2,Over-speeding
+3.8,52,50.1,Over-speeding
+3.8,55,79.3,Over-speeding
+3.84,55,74.7,Over-speeding
+3.87,55,67.5,Over-speeding
+3.9,55,73.3,Over-speeding
+3.94,55,69.7,Over-speeding
+3.97,55,56.3,Over-speeding
+4.0,55,59.7,Over-speeding
+4.04,55,60.6,Over-speeding
+4.07,55,52.5,Over-speeding
+4.11,55,60.5,Over-speeding
+4.17,55,50.8,Over-speeding
+4.58,52,-,Lane Violation
+5.01,55,-,Lane Violation
+5.08,28,-,Lane Violation
+5.08,14,-,Lane Violation
+5.08,74,63.6,Over-speeding
+5.12,74,63.4,Over-speeding
+5.18,74,54.2,Over-speeding
+5.22,74,57.6,Over-speeding
+5.38,74,52.4,Over-speeding
+5.62,74,59.1,Over-speeding
+6.26,97,-,Lane Violation
+6.43,99,58.0,Over-speeding
+6.46,99,59.0,Over-speeding
+6.5,99,89.1,Over-speeding
+6.53,99,51.3,Over-speeding
+6.56,4,-,Lane Violation
+6.56,99,54.3,Over-speeding
+6.6,99,60.2,Over-speeding
+6.63,99,67.0,Over-speeding
+6.66,99,65.3,Over-speeding
+6.7,99,55.7,Over-speeding
+6.76,99,54.9,Over-speeding
+6.83,99,55.5,Over-speeding
+6.87,99,51.5,Over-speeding
+7.54,28,-,Lane Violation
+7.61,111,62.9,Over-speeding
+7.88,111,59.1,Over-speeding
+7.91,99,-,Lane Violation
+7.98,111,51.1,Over-speeding
+8.21,12,-,Lane Violation
+8.72,28,-,Lane Violation
+8.95,119,60.1,Over-speeding
+8.99,119,69.3,Over-speeding
+9.02,119,65.8,Over-speeding
+9.05,28,76.3,Over-speeding
+9.05,119,111.2,Over-speeding
+9.09,28,50.8,Over-speeding
+9.09,119,71.7,Over-speeding
+9.12,119,59.2,Over-speeding
+9.15,119,59.0,Over-speeding
+9.22,119,53.9,Over-speeding
+9.29,28,52.0,Over-speeding
+9.29,119,52.9,Over-speeding
+9.36,28,54.5,Over-speeding
+9.39,28,57.6,Over-speeding
+9.46,28,61.2,Over-speeding
+9.49,28,54.2,Over-speeding
+9.52,28,61.2,Over-speeding
+9.56,28,63.4,Over-speeding
+9.59,28,60.3,Over-speeding
+9.63,28,68.8,Over-speeding
+9.66,28,60.0,Over-speeding
+9.69,28,72.7,Over-speeding
+9.73,28,58.4,Over-speeding
+10.03,28,65.9,Over-speeding
+10.06,28,54.2,Over-speeding
+10.1,28,50.5,Over-speeding
+10.2,28,61.3,Over-speeding
+10.97,4,-,Lane Violation
+11.0,126,-,Lane Violation
+11.11,126,50.8,Over-speeding
+11.14,129,53.8,Over-speeding
+11.17,129,62.8,Over-speeding
+11.21,129,70.5,Over-speeding
+11.24,129,83.6,Over-speeding
+11.24,130,52.4,Over-speeding
+11.27,129,76.2,Over-speeding
+11.31,129,75.3,Over-speeding
+11.34,129,69.2,Over-speeding
+11.34,130,52.6,Over-speeding
+11.38,129,54.9,Over-speeding
+11.38,130,51.8,Over-speeding
+11.41,129,69.2,Over-speeding
+11.44,129,56.3,Over-speeding
+11.44,130,56.1,Over-speeding
+11.48,129,52.4,Over-speeding
+11.51,129,58.9,Over-speeding
+12.35,129,-,Lane Violation
+12.49,130,-,Lane Violation
+13.66,143,-,Lane Violation
+13.8,143,53.2,Over-speeding
+13.83,143,72.0,Over-speeding
+13.87,143,63.2,Over-speeding
+13.9,143,77.8,Over-speeding
+13.93,143,63.8,Over-speeding
+13.97,143,58.7,Over-speeding
+14.0,143,72.0,Over-speeding
+14.03,143,50.2,Over-speeding
+14.07,143,52.8,Over-speeding
+14.13,143,62.5,Over-speeding
+14.17,143,51.1,Over-speeding
+14.2,143,50.8,Over-speeding
+14.24,143,54.9,Over-speeding
+15.01,133,-,Lane Violation
+15.21,143,-,Lane Violation
+15.25,152,50.2,Over-speeding
+15.28,152,64.3,Over-speeding
+15.45,152,-,Lane Violation
+15.62,154,65.3,Over-speeding
+15.68,154,75.0,Over-speeding
+15.72,154,55.6,Over-speeding
+15.78,154,51.2,Over-speeding
+15.82,154,51.1,Over-speeding
+15.85,154,52.8,Over-speeding
+15.88,154,55.6,Over-speeding
+16.05,154,62.4,Over-speeding
+16.15,157,56.4,Over-speeding
+16.19,157,56.9,Over-speeding
+16.22,157,73.7,Over-speeding
+16.25,157,66.9,Over-speeding
+16.29,157,76.0,Over-speeding
+16.32,157,63.8,Over-speeding
+16.36,157,71.4,Over-speeding
+16.42,157,52.8,Over-speeding
+16.46,157,58.5,Over-speeding
+16.49,157,61.0,Over-speeding
+16.52,157,51.1,Over-speeding
+17.06,154,-,Lane Violation
+17.37,166,-,Lane Violation
+17.7,133,-,Lane Violation
+17.8,151,-,Lane Violation
+18.07,179,64.0,Over-speeding
+18.11,179,66.6,Over-speeding
+18.14,179,72.7,Over-speeding
+18.17,179,64.2,Over-speeding
+18.21,179,69.7,Over-speeding
+18.24,179,66.4,Over-speeding
+18.27,179,56.3,Over-speeding
+18.31,179,60.5,Over-speeding
+18.38,179,55.6,Over-speeding
+18.41,179,50.2,Over-speeding
+18.48,179,50.8,Over-speeding
+18.88,133,-,Lane Violation
+18.98,179,-,Lane Violation
+19.49,133,76.6,Over-speeding
+19.52,133,67.3,Over-speeding
+19.62,133,62.3,Over-speeding
+19.62,187,51.7,Over-speeding
+19.65,133,53.4,Over-speeding
+19.69,133,51.4,Over-speeding
+19.72,133,55.4,Over-speeding
+19.76,133,57.4,Over-speeding
+19.76,187,63.8,Over-speeding
+19.79,133,55.1,Over-speeding
+19.79,187,63.2,Over-speeding
+19.82,133,59.1,Over-speeding
+19.82,187,79.1,Over-speeding
+19.86,133,57.6,Over-speeding
+19.86,187,71.9,Over-speeding
+19.89,133,58.9,Over-speeding
+19.89,187,67.9,Over-speeding
+19.92,133,61.8,Over-speeding
+19.92,187,53.5,Over-speeding
+19.96,133,60.0,Over-speeding
+19.96,187,67.0,Over-speeding
+19.99,133,67.2,Over-speeding
+19.99,187,54.5,Over-speeding
+20.02,187,57.1,Over-speeding
+20.06,187,57.4,Over-speeding
+20.16,133,54.8,Over-speeding
+20.16,187,59.9,Over-speeding
+20.23,133,53.5,Over-speeding
+21.03,187,-,Lane Violation
+21.2,198,53.5,Over-speeding
+21.27,198,63.3,Over-speeding
+23.02,198,-,Lane Violation
+23.49,202,54.5,Over-speeding
+23.66,202,59.1,Over-speeding
+23.66,202,-,Lane Violation
+23.69,202,70.8,Over-speeding
+23.73,202,65.0,Over-speeding
+23.76,202,60.5,Over-speeding
+23.79,202,61.5,Over-speeding
+23.83,202,61.3,Over-speeding
+23.86,202,61.3,Over-speeding
+23.89,202,58.5,Over-speeding
+23.89,201,-,Lane Violation
+23.93,202,52.1,Over-speeding
+23.93,201,-,Lane Violation
+24.0,201,-,Lane Violation
+24.03,202,53.1,Over-speeding
+24.06,202,52.5,Over-speeding
+24.26,201,-,Lane Violation
+24.5,201,-,Lane Violation
+24.84,206,55.6,Over-speeding
+24.97,208,-,Lane Violation
+25.14,208,71.5,Over-speeding
+25.17,208,72.0,Over-speeding
+25.21,208,65.5,Over-speeding
+25.24,208,59.0,Over-speeding
+25.27,208,55.1,Over-speeding
+25.31,208,51.3,Over-speeding
+25.34,208,57.2,Over-speeding
+25.44,202,-,Lane Violation
+25.44,208,50.7,Over-speeding
+25.68,209,55.5,Over-speeding
+25.71,209,59.5,Over-speeding
+25.75,209,58.1,Over-speeding
+26.62,208,-,Lane Violation
+28.71,221,-,Lane Violation
+32.71,225,67.7,Over-speeding
+33.52,228,66.5,Over-speeding
+33.55,228,53.6,Over-speeding
+33.72,228,50.9,Over-speeding
+33.72,228,-,Lane Violation
+33.76,228,64.7,Over-speeding
+33.89,228,52.6,Over-speeding
+33.99,228,51.4,Over-speeding
+34.02,224,-,Lane Violation
+34.09,228,-,Lane Violation
+34.13,224,-,Lane Violation
+34.5,228,-,Lane Violation
+34.63,224,-,Lane Violation
+35.03,228,-,Lane Violation
+35.81,228,-,Lane Violation
+36.08,224,-,Lane Violation
+36.21,231,114.5,Over-speeding
+36.28,231,60.8,Over-speeding
+36.38,231,77.5,Over-speeding
+36.48,231,68.9,Over-speeding
+36.68,231,119.2,Over-speeding
+37.09,235,62.6,Over-speeding
+37.12,235,58.1,Over-speeding
+37.15,235,62.4,Over-speeding
+37.19,235,62.3,Over-speeding
+37.22,235,53.5,Over-speeding
+37.26,235,54.3,Over-speeding
+37.29,235,57.7,Over-speeding
+37.32,235,58.1,Over-speeding
+37.36,235,55.2,Over-speeding
+37.39,235,57.6,Over-speeding
+37.46,235,-,Lane Violation
+37.52,235,60.7,Over-speeding
+37.56,235,56.0,Over-speeding
+37.63,235,58.8,Over-speeding
+37.69,235,56.8,Over-speeding
+37.73,235,65.0,Over-speeding
+37.76,235,51.9,Over-speeding
+37.86,235,-,Lane Violation
+37.93,235,65.1,Over-speeding
+37.93,241,53.2,Over-speeding
+37.96,235,51.6,Over-speeding
+37.96,241,59.8,Over-speeding
+38.0,241,61.4,Over-speeding
+38.06,241,59.5,Over-speeding
+38.16,235,55.1,Over-speeding
+38.16,241,59.4,Over-speeding
+38.23,235,56.7,Over-speeding
+38.23,241,55.5,Over-speeding
+38.26,241,78.2,Over-speeding
+38.33,241,60.5,Over-speeding
+38.37,235,-,Lane Violation
+38.37,241,53.9,Over-speeding
+38.43,235,53.3,Over-speeding
+38.43,241,51.3,Over-speeding
+38.47,241,58.4,Over-speeding
+38.5,241,54.9,Over-speeding
+38.53,235,53.5,Over-speeding
+38.57,241,54.0,Over-speeding
+38.6,241,50.8,Over-speeding
+38.63,241,50.2,Over-speeding
+38.67,241,-,Lane Violation
+38.74,241,53.8,Over-speeding
+38.77,241,57.6,Over-speeding
+38.8,241,58.9,Over-speeding
+38.94,235,-,Lane Violation
+38.94,241,52.9,Over-speeding
+38.97,241,57.9,Over-speeding
+39.04,241,54.9,Over-speeding
+39.14,235,65.1,Over-speeding
+39.14,241,51.4,Over-speeding
+39.14,241,-,Lane Violation
+39.21,241,56.1,Over-speeding
+39.21,235,56.7,Over-speeding
+39.27,235,62.4,Over-speeding
+39.31,241,50.4,Over-speeding
+39.31,235,75.6,Over-speeding
+39.34,248,-,Lane Violation
+39.51,235,50.5,Over-speeding
+39.68,235,-,Lane Violation
+39.75,241,-,Lane Violation
+39.88,235,57.6,Over-speeding
+39.91,235,53.1,Over-speeding
+40.42,241,-,Lane Violation
+40.45,250,-,Lane Violation
+40.76,235,-,Lane Violation
+40.92,248,-,Lane Violation
+40.92,241,-,Lane Violation
+41.8,241,-,Lane Violation
+41.87,254,127.6,Over-speeding
+42.84,252,-,Lane Violation
+42.88,254,-,Lane Violation
+42.91,255,-,Lane Violation
+44.12,254,66.7,Over-speeding
+44.12,254,-,Lane Violation
+44.36,254,132.1,Over-speeding
+44.36,254,-,Lane Violation
+44.39,254,225.4,Over-speeding
+44.39,254,-,Lane Violation
+44.42,254,163.5,Over-speeding
+44.52,254,74.1,Over-speeding
+44.69,258,84.0,Over-speeding
+44.73,258,55.9,Over-speeding
+44.73,254,84.0,Over-speeding
+44.76,258,58.6,Over-speeding
+44.79,258,57.0,Over-speeding
+44.89,248,-,Lane Violation
+44.89,258,53.4,Over-speeding
+44.93,258,-,Lane Violation
+45.57,258,-,Lane Violation
+46.44,252,-,Lane Violation
+46.61,263,53.2,Over-speeding
+46.68,258,-,Lane Violation
+46.71,261,-,Lane Violation
+46.95,263,-,Lane Violation
+47.01,255,-,Lane Violation
+47.35,263,-,Lane Violation
+47.42,261,-,Lane Violation
+47.59,263,50.7,Over-speeding
+47.76,263,-,Lane Violation
+47.96,260,-,Lane Violation
+48.23,263,-,Lane Violation
+48.36,265,-,Lane Violation
+48.39,261,-,Lane Violation
+48.8,263,-,Lane Violation
+48.97,274,-,Lane Violation
+49.17,271,-,Lane Violation
+49.34,255,-,Lane Violation
+49.57,263,-,Lane Violation
+49.64,271,-,Lane Violation
+49.91,264,-,Lane Violation
+50.18,271,-,Lane Violation
+50.82,283,-,Lane Violation
+50.99,271,-,Lane Violation
+51.09,261,-,Lane Violation
+51.12,283,58.5,Over-speeding
+51.12,283,-,Lane Violation
+51.36,272,-,Lane Violation
+51.49,283,-,Lane Violation
+51.93,283,-,Lane Violation
+52.4,265,-,Lane Violation
+52.53,283,-,Lane Violation
+52.64,260,-,Lane Violation
+52.64,322,-,Lane Violation
+52.97,318,-,Lane Violation
+53.01,314,54.4,Over-speeding
+53.01,314,-,Lane Violation
+53.38,283,-,Lane Violation
+53.38,314,-,Lane Violation
+53.51,324,-,Lane Violation
+53.58,324,-,Lane Violation
+53.78,314,-,Lane Violation
+54.05,274,-,Lane Violation
+54.12,320,-,Lane Violation
+54.28,314,-,Lane Violation
+54.59,333,-,Lane Violation
+54.72,333,71.4,Over-speeding
+54.82,333,68.4,Over-speeding
+54.86,333,-,Lane Violation
+55.02,314,-,Lane Violation
+55.16,326,-,Lane Violation
+55.19,333,-,Lane Violation
+55.19,347,-,Lane Violation
+55.26,333,64.5,Over-speeding
+55.29,333,58.7,Over-speeding
+55.33,333,64.2,Over-speeding
+55.36,333,68.7,Over-speeding
+55.39,333,58.3,Over-speeding
+55.43,333,67.6,Over-speeding
+55.46,333,57.6,Over-speeding
+55.5,333,57.9,Over-speeding
+55.53,333,65.1,Over-speeding
+55.56,333,61.7,Over-speeding
+55.56,333,-,Lane Violation
+55.6,333,54.9,Over-speeding
+55.63,333,54.8,Over-speeding
+55.66,333,54.1,Over-speeding
+55.7,333,53.1,Over-speeding
+55.73,333,59.1,Over-speeding
+55.76,333,55.2,Over-speeding
+55.87,333,56.0,Over-speeding
+56.0,333,-,Lane Violation
+56.27,314,-,Lane Violation
+56.44,265,-,Lane Violation
+56.61,333,-,Lane Violation
+56.91,346,-,Lane Violation
+57.62,325,-,Lane Violation
+58.02,274,-,Lane Violation
+58.26,354,61.4,Over-speeding
+58.52,339,-,Lane Violation
+58.59,362,55.9,Over-speeding
+58.59,354,55.0,Over-speeding
+58.63,362,60.2,Over-speeding
+58.66,362,58.6,Over-speeding
+58.69,362,64.6,Over-speeding
+58.73,362,66.3,Over-speeding
+58.76,362,52.4,Over-speeding
+58.79,362,63.5,Over-speeding
+58.83,362,56.8,Over-speeding
+58.86,362,68.0,Over-speeding
+58.89,362,61.8,Over-speeding
+58.93,362,60.5,Over-speeding
+58.96,362,66.3,Over-speeding
+58.96,363,56.3,Over-speeding
+59.0,362,62.1,Over-speeding
+59.0,363,52.4,Over-speeding
+59.03,362,67.3,Over-speeding
+59.03,363,55.5,Over-speeding
+59.06,362,64.2,Over-speeding
+59.06,362,-,Lane Violation
+59.06,363,82.5,Over-speeding
+59.1,362,60.2,Over-speeding
+59.1,363,50.8,Over-speeding
+59.13,362,59.7,Over-speeding
+59.16,362,57.8,Over-speeding
+59.2,362,57.8,Over-speeding
+59.2,363,52.5,Over-speeding
+59.23,362,56.7,Over-speeding
+59.23,363,51.4,Over-speeding
+59.27,362,55.9,Over-speeding
+59.3,362,59.1,Over-speeding
+59.33,362,56.0,Over-speeding
+59.37,362,51.3,Over-speeding
+59.4,362,53.9,Over-speeding
+59.43,362,60.1,Over-speeding
+59.47,363,68.7,Over-speeding
+59.5,362,-,Lane Violation
+59.5,363,90.2,Over-speeding
+59.53,362,52.8,Over-speeding
+59.53,363,97.3,Over-speeding
+59.57,362,50.5,Over-speeding
+59.57,363,87.3,Over-speeding
+59.6,362,53.4,Over-speeding
+59.6,363,93.9,Over-speeding
+59.64,362,52.4,Over-speeding
+59.64,363,94.2,Over-speeding
+59.67,362,51.4,Over-speeding
+59.67,363,84.0,Over-speeding
+59.7,362,50.8,Over-speeding
+59.7,363,59.7,Over-speeding
+59.74,363,113.6,Over-speeding
+59.77,363,98.2,Over-speeding
+59.77,363,-,Lane Violation
+59.8,363,90.9,Over-speeding
+59.84,362,53.8,Over-speeding
+59.84,363,92.6,Over-speeding
+59.87,363,82.0,Over-speeding
+59.9,363,83.9,Over-speeding
+59.94,363,63.1,Over-speeding
+59.97,362,-,Lane Violation
+59.97,363,79.3,Over-speeding
+60.01,363,76.8,Over-speeding
+60.04,363,83.6,Over-speeding
+60.04,367,54.2,Over-speeding
+60.07,363,77.1,Over-speeding
+60.07,363,-,Lane Violation
+60.07,367,53.8,Over-speeding
+60.11,362,52.9,Over-speeding
+60.11,363,84.8,Over-speeding
+60.11,367,65.4,Over-speeding
+60.14,363,76.8,Over-speeding
+60.17,326,-,Lane Violation
+60.17,363,74.1,Over-speeding
+60.21,363,70.9,Over-speeding
+60.24,363,73.5,Over-speeding
+60.27,363,76.8,Over-speeding
+60.31,363,77.8,Over-speeding
+60.34,363,70.0,Over-speeding
+60.38,363,77.1,Over-speeding
+60.38,363,-,Lane Violation
+60.41,363,56.9,Over-speeding
+60.44,363,73.2,Over-speeding
+60.48,363,61.5,Over-speeding
+60.51,363,65.1,Over-speeding
+60.51,373,50.6,Over-speeding
+60.54,363,55.7,Over-speeding
+60.54,367,263.7,Over-speeding
+60.58,362,-,Lane Violation
+60.58,363,66.5,Over-speeding
+60.61,363,59.4,Over-speeding
+60.64,363,59.5,Over-speeding
+60.64,373,63.8,Over-speeding
+60.68,363,60.9,Over-speeding
+60.68,373,83.8,Over-speeding
+60.71,363,65.8,Over-speeding
+60.71,373,79.4,Over-speeding
+60.75,351,-,Lane Violation
+60.75,363,61.3,Over-speeding
+60.75,363,-,Lane Violation
+60.75,373,79.4,Over-speeding
+60.75,367,70.0,Over-speeding
+60.78,363,52.8,Over-speeding
+60.78,373,78.0,Over-speeding
+60.81,363,66.7,Over-speeding
+60.81,373,84.0,Over-speeding
+60.85,363,54.4,Over-speeding
+60.85,373,67.3,Over-speeding
+60.88,373,65.1,Over-speeding
+60.91,363,52.4,Over-speeding
+60.91,373,83.3,Over-speeding
+60.95,373,75.2,Over-speeding
+60.95,373,-,Lane Violation
+60.98,363,59.1,Over-speeding
+60.98,373,72.5,Over-speeding
+61.02,363,56.0,Over-speeding
+61.02,373,71.2,Over-speeding
+61.05,373,51.9,Over-speeding
+61.08,373,56.5,Over-speeding
+61.12,373,64.6,Over-speeding
+61.15,373,62.4,Over-speeding
+61.18,363,-,Lane Violation
+61.18,373,60.4,Over-speeding
+61.22,373,64.9,Over-speeding
+61.25,373,66.5,Over-speeding
+61.25,367,67.4,Over-speeding
+61.25,367,-,Lane Violation
+61.28,373,59.3,Over-speeding
+61.28,373,-,Lane Violation
+61.32,363,56.3,Over-speeding
+61.32,373,67.6,Over-speeding
+61.35,373,62.5,Over-speeding
+61.39,373,64.6,Over-speeding
+61.42,373,61.0,Over-speeding
+61.45,362,-,Lane Violation
+61.45,373,58.0,Over-speeding
+61.49,373,63.8,Over-speeding
+61.52,373,61.0,Over-speeding
+61.55,373,55.9,Over-speeding
+61.59,373,55.6,Over-speeding
+61.62,373,56.1,Over-speeding
+61.65,373,55.1,Over-speeding
+61.69,373,56.7,Over-speeding
+61.69,373,-,Lane Violation
+61.72,363,-,Lane Violation
+61.72,373,57.6,Over-speeding
+61.72,360,-,Lane Violation
+61.76,363,63.8,Over-speeding
+61.76,373,96.0,Over-speeding
+61.79,363,50.5,Over-speeding
+61.79,373,63.8,Over-speeding
+61.82,373,56.5,Over-speeding
+61.86,373,54.5,Over-speeding
+61.89,373,51.8,Over-speeding
+61.92,373,50.2,Over-speeding
+61.96,373,50.5,Over-speeding
+62.09,375,-,Lane Violation
+62.13,373,-,Lane Violation
+62.19,367,55.5,Over-speeding
+62.19,367,-,Lane Violation
+62.23,346,-,Lane Violation
+62.33,271,-,Lane Violation
+62.36,271,-,Lane Violation
+62.43,271,-,Lane Violation
+62.77,367,-,Lane Violation
+63.37,377,-,Lane Violation
+63.57,369,-,Lane Violation
+63.77,367,-,Lane Violation
+63.81,377,67.9,Over-speeding
+63.84,362,-,Lane Violation
+64.45,252,-,Lane Violation
+64.68,419,-,Lane Violation
+64.92,371,-,Lane Violation
+65.15,339,-,Lane Violation
+65.19,376,-,Lane Violation
+66.23,325,-,Lane Violation
+66.5,326,-,Lane Violation
+66.77,252,55.8,Over-speeding
+67.07,260,-,Lane Violation
+68.12,372,-,Lane Violation
+68.62,477,-,Lane Violation
+68.65,476,-,Lane Violation
+68.79,492,50.4,Over-speeding
+68.86,375,-,Lane Violation
+68.86,260,51.8,Over-speeding
+68.86,476,55.2,Over-speeding
+68.86,492,60.4,Over-speeding
+69.02,371,-,Lane Violation
+69.83,468,-,Lane Violation
+70.03,339,-,Lane Violation
+70.84,351,-,Lane Violation
+71.11,496,-,Lane Violation
+71.31,376,-,Lane Violation
+71.41,497,-,Lane Violation
+71.92,476,-,Lane Violation
+72.12,369,-,Lane Violation
+72.36,375,-,Lane Violation
+72.36,483,-,Lane Violation
+72.69,511,-,Lane Violation
+73.0,510,-,Lane Violation
+73.33,393,-,Lane Violation
+73.6,487,-,Lane Violation
+73.64,487,-,Lane Violation
+73.97,351,-,Lane Violation
+74.17,468,-,Lane Violation
+74.17,376,-,Lane Violation
+74.78,369,-,Lane Violation
+74.78,487,-,Lane Violation
+74.81,487,-,Lane Violation
+74.91,487,-,Lane Violation
+74.98,487,-,Lane Violation
+75.02,534,-,Lane Violation
+75.05,487,-,Lane Violation
+75.08,487,-,Lane Violation
+75.52,487,-,Lane Violation
+75.76,511,-,Lane Violation
+75.82,525,-,Lane Violation
+75.86,372,-,Lane Violation
+76.09,351,183.0,Over-speeding
+76.13,351,100.8,Over-speeding
+76.26,536,-,Lane Violation
+76.36,483,-,Lane Violation
+76.39,468,-,Lane Violation
+76.6,369,52.8,Over-speeding
+76.8,545,-,Lane Violation
+76.93,548,58.8,Over-speeding
+77.03,535,-,Lane Violation
+77.07,548,53.3,Over-speeding
+77.17,519,-,Lane Violation
+77.81,534,-,Lane Violation
+77.88,372,-,Lane Violation
+78.28,393,-,Lane Violation
+78.52,483,-,Lane Violation
+78.62,510,-,Lane Violation
+78.75,535,-,Lane Violation
+79.39,372,51.8,Over-speeding
+79.39,545,-,Lane Violation
+79.46,372,62.3,Over-speeding
+79.46,565,60.4,Over-speeding
+79.59,566,-,Lane Violation
+79.83,535,-,Lane Violation
+80.03,372,95.8,Over-speeding
+80.03,393,-,Lane Violation
+80.23,525,-,Lane Violation
+80.23,581,-,Lane Violation
+80.6,542,-,Lane Violation
+80.6,557,-,Lane Violation
+80.64,584,-,Lane Violation
+80.87,535,55.5,Over-speeding
+80.94,566,-,Lane Violation
+80.97,535,52.9,Over-speeding
+81.01,535,54.0,Over-speeding
+81.04,535,50.8,Over-speeding
+81.07,535,55.5,Over-speeding
